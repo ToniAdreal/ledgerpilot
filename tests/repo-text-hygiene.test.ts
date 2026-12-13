@@ -34,7 +34,7 @@ function editorSection(header: string): string {
   return next === -1 ? rest : rest.slice(0, next);
 }
 
-const SKIP_DIRS = new Set(["node_modules", ".next", ".git", "coverage", "out"]);
+const SKIP_DIRS = new Set(["node_modules", ".next", ".git", "coverage", "out", "run-logs"]);
 const SKIP_FILES = new Set([".env", ".env.local"]);
 const SKIP_EXTS = new Set([".ico", ".tsbuildinfo"]);
 
